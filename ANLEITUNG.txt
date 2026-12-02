@@ -1,19 +1,40 @@
-MEIN CODE-SCANNER – VERSION 3 (QR + EAN / BARCODES)
+GUNDIS CODE-SCANNER – VERSION 7
 
-Unterstützt QR-Code, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39 und ITF.
-Bibliothek: ZXing (MIT-Lizenz), geladen via jsDelivr; beim ersten Aufruf wird Internetzugang benötigt.
-Scans und Kamerabilder werden nicht an einen Server versendet.
+Gundis Code-Scanner ist eine Web-App für iPhone und Android.
 
-UPDATE AUF DEM BESTEHENDEN GITHUB-REPOSITORY
-1. Auf github.com anmelden.
-2. Repository qr-scanner öffnen.
-3. Add file > Upload files.
-4. Die Dateien index.html, manifest.webmanifest, sw.js und ANLEITUNG.txt aus diesem entpackten Ordner wählen und hochladen.
-   Der vorhandene Ordner icons/ kann unverändert bleiben.
-5. Commit changes bestätigen.
-6. GitHub Actions / Pages prüfen, ob der neue Stand veröffentlicht wurde.
-7. Auf iPhone in Safari und auf Samsung in Chrome die bestehende Webseite neu laden.
-   Bei alten PWA-Versionen gegebenenfalls die installierte App entfernen und neu hinzufügen.
+FUNKTIONEN
 
-Hinweis: Manche sehr kleinen oder beschädigten Barcodes lassen sich mit der Smartphone-Kamera nur schwer lesen.
-Barcode-Nummern identifizieren nicht automatisch Produktnamen; dafür wäre eine externe Produktdatenbank nötig.
+- QR-Codes und verschiedene Strichcodes mit der Kamera scannen.
+- Einen Code aus einem gespeicherten Bild einlesen.
+- Erkannte Texte kopieren.
+- Erkannte Webadressen auf Wunsch öffnen.
+- Für EAN- und UPC-Produktcodes Informationen bei Open Food Facts
+  abrufen, sofern dort ein passender Eintrag vorhanden ist.
+
+NUTZUNG
+
+1. Die veröffentlichte App im Browser auf dem Smartphone öffnen.
+2. Auf „Kamera starten“ tippen und den Kamerazugriff erlauben.
+3. Den Code vor die Kamera halten.
+4. Bei Bedarf den erkannten Text kopieren oder einen Link öffnen.
+
+Die App kann über das Browsermenü zum Startbildschirm hinzugefügt
+werden. Für den Kamerazugriff ist in der Regel eine HTTPS-Adresse nötig.
+
+DATENSCHUTZ UND INTERNET
+
+Die Scan-Erkennung erfolgt auf dem Gerät. Bei EAN- und UPC-Codes wird
+die erkannte Nummer zur Produktsuche an Open Food Facts übertragen.
+Dafür ist eine Internetverbindung erforderlich. Die Scanner-Bibliothek
+wird ebenfalls aus dem Internet geladen.
+
+Links werden nicht automatisch geöffnet. Produktinformationen können
+unvollständig oder fehlerhaft sein.
+
+DATEIEN
+
+index.html             Benutzeroberfläche und Programm
+manifest.webmanifest   Angaben für die Installation als Web-App
+sw.js                  Service Worker
+icons/                 Symbole der App
+ANLEITUNG.txt          Diese Anleitung
